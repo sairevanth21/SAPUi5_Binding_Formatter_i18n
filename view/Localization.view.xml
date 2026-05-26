@@ -1,0 +1,25 @@
+<mvc:View
+    controllerName="anteric.training.controller.Localization"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:mvc="sap.ui.core.mvc">
+
+<Panel headerText="Localization(i18n)" width="100%" class="sapUiResponsivePadding" expandable="true" expanded="false">
+     <f:SimpleForm layout="ResponsiveGridLayout">
+
+         <f:content>
+           <Label text="{i18n>mainLabelFirstname}"/>
+           <Text id="idInputFname" text="{/employee/firstname}"/>
+
+           <Label text="{i18n>mainLabelLastname}"/>
+           <Text id="idLastname" text="{/employee/lastname}"/>
+
+           <Label text="{i18n>mainLabelBirthDay}"/>
+           <Text id="idDOB" text="{path:'/employee/dob',
+                                    type:'sap.ui.model.type.Date',
+                                    formatOptions:{source:{pattern:'yyyy/MM/dd'},style:'medium'}}"
+                                    parseError="onError"/>
+         </f:content>
+     </f:SimpleForm>
+</Panel>
+</mvc:View>

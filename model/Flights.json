@@ -1,0 +1,11 @@
+{
+    "carriers":[
+  {"carrId":"AI", "name":"Air India", "currency":"EUR", "connId":"007", "cityFrom":"New York", "cityTo":"New Delhi", "price":125, "seatMax":300, "seatOcc":75},
+
+  {"carrId":"BA", "name":"British Airways", "currency":"GBP", "connId":"101", "cityFrom":"London", "cityTo":"Paris", "price":90, "seatMax":180, "seatOcc":120},
+
+  {"carrId":"EK", "name":"Emirates", "currency":"AED", "connId":"202", "cityFrom":"Dubai", "cityTo":"Sydney", "price":450, "seatMax":350, "seatOcc":200},
+
+  {"carrId":"LH", "name":"Lufthansa", "currency":"EUR", "connId":"303", "cityFrom":"Frankfurt", "cityTo":"Tokyo", "price":600, "seatMax":300, "seatOcc":250}
+    ]
+}

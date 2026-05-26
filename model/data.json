@@ -1,0 +1,12 @@
+{
+"data":[
+    {"carrId":"AA", "connId":"0017", "cityFrom":"New York", "cityTo":"San Fransisco"},
+    {"carrId":"Az", "connId":"0018", "cityFrom":"Rome", "cityTo":"Frankfurt"},
+    {"carrId":"JL", "connId":"0917", "cityFrom":"Tokyo", "cityTo":"Frankfurt"},
+    {"carrId":"DL", "connId":"0467", "cityFrom":"Frankfurt", "cityTo":"Berlin"},
+    {"carrId":"LH", "connId":"3577", "cityFrom":"Rome", "cityTo":"Frankfurt"},
+    {"carrId":"QF", "connId":"0005", "cityFrom":"New York", "Singapore":"Frankfurt"},
+    {"carrId":"SQ", "connId":"0017", "cityFrom":"New York", "cityTo":"Singapore"},
+    {"carrId":"UA", "connId":"3516", "cityFrom":"New York", "cityTo":"Frankfurt"}  
+]
+}

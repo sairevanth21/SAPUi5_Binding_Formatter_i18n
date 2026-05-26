@@ -1,0 +1,23 @@
+<mvc:View
+    controllerName="anteric.training.controller.ElementBinding"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core"
+    xmlns:mvc="sap.ui.core.mvc">
+
+<Panel headerText="Element Binding" expandable="true" expanded="false">
+     <content>
+       <ComboBox items="{/data}" selectionChange="onChange">
+        <items>
+          <core:Item text="{department}"/>
+       </items>
+       </ComboBox>
+       <List id="idEmployeeList1" headerText="Students for department" items="{employees}">
+       <items>
+       <StandardListItem title="{name}"></StandardListItem>
+       </items>
+       </List>
+     </content>
+</Panel>
+</mvc:View>

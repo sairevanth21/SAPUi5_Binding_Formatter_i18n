@@ -1,0 +1,18 @@
+<core:FragmentDefinition
+       xmlns="sap.m"
+       xmlns:core="sap.ui.core" 
+       xmlns:f="sap.ui.layout.form">
+<Panel headerText="Json Model With Local Data" width="100%"
+              class="sapUiResponsiveContentPadding" expand="true" expandable="true">
+         <content>
+         <f:SimpleForm layout="ResponsiveGridLayout">
+         <f:content>
+             <Text text="First Name" ></Text>
+             <Input id="idInputName" value="{/firstName}" change="onChange" enabled="{/enabled}"/>
+             <CheckBox selected="{/enabled}"></CheckBox>
+         </f:content>
+         </f:SimpleForm>
+         </content>
+              </Panel>
+
+</core:FragmentDefinition>

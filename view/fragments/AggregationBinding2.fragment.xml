@@ -1,0 +1,49 @@
+<c:FragmentDefinition
+xmlns="sap.m"
+xmlns:c="sap.ui.core"
+xmlns:f="sap.ui.layout.form">
+
+    <Panel headerText="Aggregation Binding Using Template Controls"
+           width="100%"
+           class="sapUiResponsiveContentPadding"
+           expanded="false"
+           expandable="true">
+
+        <!-- Carousel -->
+        <Carousel pages="{connections>/data}">
+            <pages>
+                <f:SimpleForm layout="ResponsiveGridLayout">
+                    <f:content>
+                        <Label text="Carrier"/>
+                        <Text text="{connections>carrId}"/>
+
+                        <Label text="Flight Number"/>
+                        <Text text="{connections>connId}"/>
+
+                        <Label text="Departure"/>
+                        <Text text="{connections>cityFrom}"/>
+
+                        <Label text="Destination"/>
+                        <Text text="{connections>cityTo}"/>
+                    </f:content>
+                </f:SimpleForm>
+            </pages>
+        </Carousel>
+
+        <!-- List -->
+        <List headerText="Connections With Complex Binding"
+              items="{connections>/data}">
+
+            <items>
+                <StandardListItem
+                    title="{connections>carrId}:{connections>connId}"
+                    description="{connections>cityFrom} to {connections>cityTo}"
+                    info="{= 'Status: ' + ${connections>Status} }"
+                    infoState="{= ${connections>Status} || 'None' }"/>
+            </items>
+
+        </List>
+
+    </Panel>
+
+</c:FragmentDefinition>

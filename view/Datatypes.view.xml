@@ -1,0 +1,77 @@
+<mvc:View
+    xmlns="sap.m"
+    controllerName="anteric.training.controller.Datatypes"
+    xmlns:l="sap.ui.layout"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core"
+    xmlns:mvc="sap.ui.core.mvc">
+
+<Panel headerText="Binding DataTypes" expandable="true" expanded="false">
+    <content>
+        <f:SimpleForm layout="ResponsiveGridLayout">
+            <f:content>
+
+                <Label text="First Name"/>
+                <Input value="{/employee/firstName}"/>
+
+                <Label text="Last Name"/>
+                <Input value="{/employee/lastName}"/>
+
+                <Label text="Salary"/>
+                <Input value="{
+                    path: '/employee/salary',
+                    type: 'sap.ui.model.type.Float',
+                    formatOptions: {
+                        minFractionDigits: 2,
+                        maxFractionDigits: 2
+                    },
+                    constraints: {
+                        minimum: 0
+                    }    
+                }"/>
+                <Label text="No Of Employees"/>
+                <Input value="{
+                    path: '/company/numberofEmployees',
+                    type: 'sap.ui.model.type.Integer',
+                    formatOptions: {
+                        groupEnabled:true,
+                        groupingSeparaor:'.',
+                        minFractionDigits: 2,
+                        maxFractionDigits: 2
+                    },
+                    constraints: {
+                        minimum: 1, maximum:500000
+                    }   
+                }"/>
+
+                <Label text="Department"/>
+                <Input value="{
+                    path: '/employee/department',
+                    type: 'sap.ui.model.type.String',
+                    formatOptions: {maxLength: 20},
+                    constraints: {
+                         maxLength:20
+                    }   
+                }"/>
+
+                <Label text="Date Of Birth"/>
+                <Input value="{
+                    path: '/employee/dob',
+                    type: 'sap.ui.model.type.Date',
+                    formatOptions:{source:{pattern:'yyyy/MM/dd'}, style:'medium'}
+                }"
+                parseError="onError"/>
+
+                <Label text="Zipcode"/>
+                <Input id="idZipcode"
+                       value="{
+                                path: '/employee/Zipcode',
+                                type: 'anteric.training.types.ZipCode'
+                       }"
+                       validationError="onError"/>
+
+            </f:content>
+        </f:SimpleForm>
+    </content>
+</Panel>
+</mvc:View>

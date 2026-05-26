@@ -1,0 +1,24 @@
+<mvc:View
+    controllerName="anteric.training.controller.ViewPanel"
+    
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core"
+    xmlns:mvc="sap.ui.core.mvc">
+
+<Panel headerText="ElementBinding">
+     <content>
+     <core:Fragment id="idFrag" fragmentName="anteric.training.view.fragments.XmlFrag" type="XML"/>
+     <core:Fragment id="idCompanies1" fragmentName="anteric.training.view.fragments.AggregationBinding" type="XML"/> 
+     <core:Fragment id="idCompanies2" fragmentName="anteric.training.view.fragments.AggregationBinding2" type="XML"/> 
+     <mvc:XMLView id="idXMLViewElementBinding" viewName="anteric.training.view.ElementBinding"/>
+     <mvc:XMLView id="idXMLViewEBDT" viewName="anteric.training.view.Datatypes"/>
+     <mvc:XMLView id="idXMLViewFor" viewName="anteric.training.view.Formatters"/>
+     <mvc:XMLView id="idXMLViewFor1" viewName="anteric.training.view.Localization"/>
+
+
+     </content>
+
+</Panel>
+</mvc:View>

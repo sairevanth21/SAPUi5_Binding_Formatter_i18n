@@ -1,0 +1,24 @@
+<c:FragmentDefinition
+xmlns="sap.m"
+xmlns:c="sap.ui.core"
+xmlns:f="sap.ui.layout.form">
+
+    <Panel headerText="Aggregation Binding Using Template Controls" width="100%"
+            class="sapUiResponsiveContentPadding" expanded="false" expandable="true">
+        <content>
+        <f:SimpleForm layout="ResponsiveLayout">
+        <f:content>
+            <List headerText="Companies" items="{/companies}">
+              <items>
+                <StandardListItem title="{name}" description="{country} x {city}" infoState="{Status}" info="Status: {Status}"></StandardListItem>
+              </items>
+            </List>
+        </f:content>
+        </f:SimpleForm>
+        <Panel >
+          <f:SimpleForm > </f:SimpleForm>
+        </Panel>
+        
+        </content>
+    </Panel>
+</c:FragmentDefinition>

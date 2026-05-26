@@ -1,0 +1,14 @@
+{
+    "data":[
+        {
+            "department":"HR",
+            "employees":[{"name":"Don joe"},{"name":"Stark"}]
+        },
+        {"department":"Sport",
+         "employees":[{"name":"Mark Wood"},{"name":"John Deer"},{"name":"Rishab"}]
+    },
+    {"department":"Development",
+         "employees":[{"name":"Side Bottom"},{"name":"John"},{"name":"Pant"}]
+    }
+    ]
+}

@@ -1,0 +1,12 @@
+<mvc:View
+    controllerName="anteric.training.controller.App"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc">
+
+    <!-- <Text text="Welcome to SAP UI5 First View"/>
+    <Button text="Click Me" press="onButtonPress"/>
+    <Button text="Submit" press="onSubmit"/> -->
+
+    <!-- <mvc:JSView id="idJsView" viewName="anteric.training.view.View1"/> -->
+    <mvc:XMLView id="idXMLViewPanel" viewName="anteric.training.view.ViewPanel"/>
+</mvc:View>
